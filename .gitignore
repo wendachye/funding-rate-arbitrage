@@ -1,0 +1,38 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Local restored original script may contain historical hardcoded credentials.
+FRA_SingleLegStrategy_MultiExchange_Part10.py
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Logs and generated trade output
+*.log
+fra_single_leg_bot.log
+fra_single_leg_trade_log.csv
+
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
